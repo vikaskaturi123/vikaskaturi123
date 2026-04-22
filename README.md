@@ -97,3 +97,89 @@ Expert in:
 
 > **CDP Modernization & Data Residency Migration**
 > Migrated 200+ TB of customer, billing, and digital data from multi-region Snowflake to Canada CA-Central (PIPEDA / Law 25 compliance) with zero data loss using Databricks, Airflow, Great Expectations, and Terraform.
+
+> **Real-Time Mobility & Network Insights Platform**
+> Built event-driven pipelines processing millions of daily network events using Kafka → Spark Structured Streaming → Delta Lake + Snowflake, with DBT models powering real-time dashboards and ML workloads.
+
+---
+
+### 🟠 Data Analytics Engineer — Bosch, India
+**Jun 2022 – Dec 2023** | `ADF` `Databricks` `PySpark` `Delta Lake` `SQL Server` `Power BI` `Snowflake` `Kafka` `Azure Purview`
+
+- Migrated legacy SQL Server workloads to Azure Data Lake + Databricks lakehouse using ADF and PySpark
+- Processed **50M+ daily IoT sensor events** into Delta Lake for high-volume telemetry analytics
+- Built Power BI dashboards reducing defect detection time by **35%**
+- Automated metadata-driven ADF templates, reducing manual onboarding by **60%**
+- Achieved **>99.9% data accuracy** through automated validation and reconciliation checks
+- Established governance using Azure Purview for lineage, cataloging, and data classification
+
+**Key Project:**
+
+> **IoT Telemetry Integration & Manufacturing Analytics Modernization**
+> Ingested 50M+ daily events from assembly lines and PLC sensors into Delta Lake via ADF + Databricks. Built curated tables serving Power BI reports for plant utilization, cycle-time tracking, and predictive bottleneck detection.
+
+---
+
+### 🟢 Data Engineer — OYO, India
+**Mar 2020 – Jun 2022** | `Python` `SQL` `Spark` `Hadoop` `Hive` `Airflow` `Kafka` `AWS S3` `Redshift` `Tableau`
+
+- Built large-scale Spark ETL pipelines processing **1TB+/day** of booking, occupancy, and revenue data
+- Reduced data delivery latency from **8 hours to 45 minutes** through Airflow DAG automation
+- Integrated booking, CRM, vendor, and partner data into AWS S3 + Redshift for ML and reporting
+
+**Key Project:**
+
+> **Dynamic Pricing & Occupancy Analytics Platform**
+> Built the analytics foundation for OYO's dynamic pricing engine — Spark pipelines consolidating booking, occupancy, and competitive pricing data into curated datasets used by ML models for demand forecasting, cancellation prediction, and price elasticity analysis.
+
+---
+
+## Certifications
+
+| Certification | Status |
+|---|---|
+| 🏅 Databricks Certified Data Engineer Associate | ✅ Completed |
+| 🏅 HashiCorp Terraform Associate | ✅ Completed |
+| 🔄 Microsoft Azure Data Engineer Associate (DP-203) | 🔄 In Progress |
+| 🔄 Snowflake SnowPro Core Certification | 🔄 In Progress |
+| 🔄 AWS Certified Data Engineer – Associate | 🔄 In Progress |
+
+---
+
+## Education
+
+| Degree | Institution | Year |
+|---|---|---|
+| 🎓 Master's in Cyber Security | New York Institute of Technology (NYIT), Vancouver | Jan 2024 – Jul 2025 |
+| 🎓 Bachelor of Technology (B.Tech) | Lovely Professional University (LPU), India | 2023 |
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+![Vikas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vikaskaturi123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+&nbsp;&nbsp;
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vikaskaturi123&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## What I'm Currently Working On
+
+- Building real-time data platforms at **TELUS** supporting millions of customers
+- Completing **Azure DP-203**, **Snowflake SnowPro Core**, and **AWS Data Engineer** certifications
+- Deepening expertise in **data mesh architecture** and **lakehouse governance**
+
+---
+
+<div align="center">
+
+*"Data is the new oil — I build the pipelines that refine it."*
+
+[![LinkedIn](https://img.shields.io/badge/Let's%20Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-katuri)
+[![Email](https://img.shields.io/badge/Reach%20Me-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikaskaturi8@gmail.com)
+
+</div>
