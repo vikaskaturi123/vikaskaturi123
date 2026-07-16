@@ -151,7 +151,7 @@ Expert in:
 | Degree | Institution | Year |
 |---|---|---|
 | 🎓 Master's in Cyber Security | New York Institute of Technology (NYIT), Vancouver | Jan 2024 – Jul 2025 |
-| 🎓 Bachelor of Technology (B.Tech) | Lovely Professional University (LPU), India | 2023 |
+| 🎓 Bachelor of Technology (B.Tech) | Lovely Professional University (LPU), India | 2017 | 2021
 
 ---
 
