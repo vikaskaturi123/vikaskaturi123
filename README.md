@@ -5,7 +5,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vikas--katuri-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-katuri)
-[![Email](https://img.shields.io/badge/Email-vikaskaturi8%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikaskaturi8@gmail.com)
+[![Email](https://img.shields.io/badge/Email-vikaskaturi007%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikaskaturi8@gmail.com)
 [![Location](https://img.shields.io/badge/Vancouver-Canada-FF0000?style=for-the-badge&logo=google-maps&logoColor=white)](#)
 
 </div>
